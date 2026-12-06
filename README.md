@@ -1,16 +1,32 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Luka-yuri/Luka-yuri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+$\Large {\color{#FF0000}{\mathrm{i\ love\ }}}$ $\Large {\color{#808080}{\mathrm{my\ }}}$ [gf](https://github.com/porcelainCounselor)
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+<img src="ezgif-1a0a83752157cb6e.gif" width="400">
+
+
+
+<br><br>
+
+The sunshine ${\color{#FF0000}{\mathrm{girl}}}$ is sleeping <br>
+She falls and dreams ${\color{#808080}{\mathrm{alone}}}$
+
+<br>
+
+⋆ ˚｡⋆୨୧˚ ˚୨୧⋆｡˚ ⋆
+
+<br>
+
+And ${\color{#808080}{\mathrm{me}}}$ I am her dagger <br>
+Too numb to feel ${\color{#FF0000}{\mathrm{her}}}$ pain 
+
+<br><br>
+
+## **DNI**
+basic DNI, darkshippers/proshippes, toxic people
+
+</div>
